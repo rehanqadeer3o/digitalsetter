@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Digital Setter Pro | Industry Insights & Digital Marketing Tips</title>
+    <meta name="description" content="Stay updated with latest design trends, web development best practices, and digital marketing strategies. Expert insights from Digital Setter Pro's knowledge center.">
+    <meta name="keywords" content="digital marketing blog, web development tips, graphic design trends, Gujranwala business insights, IT services blog">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Blog - Digital Setter Pro | Industry Insights & Digital Marketing Tips">
+    <meta property="og:description" content="Stay updated with latest design trends, web development best practices, and digital marketing strategies from Digital Setter Pro.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://digitalsetterpro.com/blog">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?q=80&w=2940&auto=format&fit=crop">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Blog - Digital Setter Pro">
+    <meta name="twitter:description" content="Expert insights on digital marketing, web development, and design trends.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?q=80&w=2940&auto=format&fit=crop">
+    
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- JSON-LD Schema Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Blog",
+        "name": "Digital Setter Pro Blog",
+        "description": "Industry insights, tutorials, and thought leadership content on digital marketing, web development, and design trends",
+        "url": "https://digitalsetterpro.com/blog",
+        "publisher": {
+            "@type": "Organization",
+            "name": "Digital Setter Pro",
+            "logo": {
+                "@type": "ImageObject",
+                "url": "https://digitalsetterpro.com/logo.png"
+            }
+        }
+    }
+    </script>
+  <script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Fdigitalse8069back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.9"></script>
+  <script type="module" src="https://static.rocket.new/rocket-shot.js?v=0.0.1"></script>
+  </head>
+<body class="bg-background text-text-primary">
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm border-b border-border-light shadow-subtle">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="font-inter font-bold text-xl text-text-primary">Digital Setter</h1>
+                        <p class="text-xs text-text-secondary font-medium">Pro</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary-600 transition-smooth">Home</a>
+                    <a href="services.html" class="text-text-secondary hover:text-primary-600 transition-smooth">Services</a>
+                    <a href="portfolio.html" class="text-text-secondary hover:text-primary-600 transition-smooth">Portfolio</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary-600 transition-smooth">About</a>
+                    <a href="blog.html" class="text-primary-600 font-semibold hover:text-primary-700 transition-smooth">Blog</a>
+                    <a href="contact.html" class="btn-primary">Get Quote</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button class="md:hidden p-2 rounded-lg hover:bg-primary-50 transition-smooth" id="mobile-menu-btn">
+                    <svg class="w-6 h-6 text-text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="md:hidden mt-4 pb-4 border-t border-border-light hidden" id="mobile-menu">
+                <div class="flex flex-col space-y-3 pt-4">
+                    <a href="homepage.html" class="text-text-secondary hover:text-primary-600 transition-smooth py-2">Home</a>
+                    <a href="services.html" class="text-text-secondary hover:text-primary-600 transition-smooth py-2">Services</a>
+                    <a href="portfolio.html" class="text-text-secondary hover:text-primary-600 transition-smooth py-2">Portfolio</a>
+                    <a href="about.html" class="text-text-secondary hover:text-primary-600 transition-smooth py-2">About</a>
+                    <a href="blog.html" class="text-primary-600 font-semibold py-2">Blog</a>
+                    <a href="contact.html" class="btn-primary mt-4 text-center">Get Quote</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-gradient-to-br from-primary-50 to-secondary-50 overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1676279170337-c838813c7e39" 
+                 alt="Modern workspace with laptop showing blog content and digital marketing analytics" 
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://images.pexels.com/photos/265087/pexels-photo-265087.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+        </div>
+        
+        <div class="relative container mx-auto px-4 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-4xl md:text-6xl font-inter font-bold mb-6 animate-fade-in">
+                    Knowledge Center
+                    <span class="block text-gradient-primary bg-gradient-to-r from-primary-600 to-secondary-600 bg-clip-text text-transparent">
+                        & Industry Insights
+                    </span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 text-text-secondary animate-slide-up">
+                    Stay ahead with expert insights on digital trends, practical tutorials, and local business success stories
+                </p>
+                
+                <!-- Newsletter Subscription -->
+                <div class="bg-white/80 backdrop-blur-sm rounded-2xl p-6 max-w-2xl mx-auto animate-slide-up">
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <input type="email" placeholder="Enter your email for weekly insights" 
+                               class="input-field flex-1" id="newsletter-email">
+                        <button class="btn-primary whitespace-nowrap" onclick="subscribeNewsletter()">
+                            Subscribe Now
+                        </button>
+                    </div>
+                    <p class="text-sm text-text-secondary mt-2">Join 500+ professionals getting weekly digital insights</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Categories Filter -->
+    <section class="py-12 bg-surface border-b border-border-light">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="category-filter active bg-primary-500 text-white px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-600" data-category="all">
+                    All Posts
+                </button>
+                <button class="category-filter bg-gray-100 text-text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-50 hover:text-primary-600" data-category="design">
+                    Design Trends
+                </button>
+                <button class="category-filter bg-gray-100 text-text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-50 hover:text-primary-600" data-category="development">
+                    Web Development
+                </button>
+                <button class="category-filter bg-gray-100 text-text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-50 hover:text-primary-600" data-category="marketing">
+                    Digital Marketing
+                </button>
+                <button class="category-filter bg-gray-100 text-text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-50 hover:text-primary-600" data-category="local">
+                    Local Business
+                </button>
+                <button class="category-filter bg-gray-100 text-text-primary px-6 py-3 rounded-lg font-inter font-semibold transition-smooth hover:bg-primary-50 hover:text-primary-600" data-category="tutorials">
+                    Tutorials
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Article -->
+    <section class="py-20 bg-surface">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold mb-4">Featured Article</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Our most popular and impactful content this month
+                </p>
+            </div>
+
+            <div class="max-w-6xl mx-auto">
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300" onclick="openArticle('featured')">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                        <div class="relative overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1516383274235-5f42d6c6426d" 
+                                 alt="Digital marketing dashboard showing analytics and growth metrics for local Gujranwala businesses" 
+                                 class="w-full h-64 lg:h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                                 onerror="this.src='https://images.pixabay.com/photo/2016/11/19/14/00/code-1839406_1280.jpg'; this.onerror=null;">
+                            <div class="absolute top-4 left-4">
+                                <span class="bg-primary-500 text-white px-3 py-1 rounded-full text-sm font-semibold">Featured</span>
+                            </div>
+                        </div>
+                        <div class="p-8 lg:p-12 flex flex-col justify-center">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <span class="bg-secondary-100 text-secondary-600 px-3 py-1 rounded-full text-sm font-semibold">Digital Marketing</span>
+                                <span class="text-text-secondary text-sm">October 25, 2025</span>
+                            </div>
+                            <h3 class="text-2xl md:text-3xl font-inter font-bold mb-4 group-hover:text-primary-600 transition-colors">
+                                How Gujranwala Businesses Increased Sales by 300% with Digital Marketing
+                            </h3>
+                            <p class="text-text-secondary mb-6 text-lg">
+                                Discover the exact strategies local businesses used to transform their digital presence and achieve remarkable growth in just 6 months.
+                            </p>
+                            <div class="flex items-center justify-between">
+                                <div class="flex items-center space-x-3">
+                                    <img src="https://images.unsplash.com/photo-1679316381960-9353631f8ad8" 
+                                         alt="Ahmed Hassan, Digital Marketing Expert at Digital Setter Pro" 
+                                         class="w-10 h-10 rounded-full object-cover"
+                                         onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                    <div>
+                                        <p class="font-inter font-semibold text-sm">Ahmed Hassan</p>
+                                        <p class="text-text-secondary text-xs">Digital Marketing Expert</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center text-primary-600 font-semibold group-hover:text-primary-700">
+                                    Read More
+                                    <svg class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts Grid -->
+    <section class="py-20 bg-gradient-to-br from-primary-50 to-secondary-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold mb-4">Latest Articles</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Fresh insights and practical tips to grow your digital presence
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="blog-posts-grid">
+                <!-- Blog Post 1 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="design" onclick="openArticle('design-trends-2025')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1712728267659-c68266df4fd0" 
+                             alt="Modern graphic design workspace showing 2025 design trends with color palettes and typography samples" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-primary-500 text-white px-2 py-1 rounded text-sm font-semibold">Design Trends</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 23, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">5 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            Top 10 Graphic Design Trends for 2025
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Explore the latest design trends that will dominate 2025, from AI-generated graphics to sustainable design practices.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1675119715594-30fde4bd3dbc" 
+                                     alt="Sarah Ahmed, Senior Graphic Designer at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Sarah Ahmed</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('design-trends-2025', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="development" onclick="openArticle('web-performance-guide')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1587391073916-da2e5db21924" 
+                             alt="Web developer optimizing website performance with code editor and performance metrics dashboard" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.pixabay.com/photo/2016/11/30/20/58/programming-1873854_1280.png'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-secondary-500 text-white px-2 py-1 rounded text-sm font-semibold">Web Development</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 20, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">8 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            Complete Guide to Website Performance Optimization
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Learn proven techniques to make your website load faster and improve user experience with practical optimization strategies.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1592822894876-d456ebf58e4b" 
+                                     alt="Muhammad Ali, Lead Web Developer at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Muhammad Ali</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('web-performance-guide', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="marketing" onclick="openArticle('social-media-strategy')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1676276375581-da33fe6d1c8b" 
+                             alt="Social media marketing strategy planning with analytics dashboard and content calendar" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.pexels.com/photos/267350/pexels-photo-267350.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent-500 text-white px-2 py-1 rounded text-sm font-semibold">Digital Marketing</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 18, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">6 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            Social Media Strategy That Actually Works in 2025
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Discover the social media strategies that are driving real results for businesses in Pakistan and beyond.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1589087394593-e1f8a7d30fed" 
+                                     alt="Fatima Khan, Social Media Strategist at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Fatima Khan</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('social-media-strategy', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 4 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="local" onclick="openArticle('gujranwala-business-success')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1729766462980-35ec5ec49491" 
+                             alt="Successful local business owner in Gujranwala celebrating digital transformation and increased sales" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-success-500 text-white px-2 py-1 rounded text-sm font-semibold">Local Business</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 15, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">4 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            From Local Shop to Digital Success: A Gujranwala Story
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            How a traditional textile business in Gujranwala transformed into a thriving online enterprise with the right digital strategy.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1666249246648-04876acb35a6" 
+                                     alt="Ahmed Hassan, Business Development Manager at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Ahmed Hassan</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('gujranwala-business-success', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 5 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="tutorials" onclick="openArticle('autocad-tutorial')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1568057373106-63057e421d1c" 
+                             alt="AutoCAD tutorial showing architectural blueprint design process with technical drawings and measurements" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.unsplash.com/photo-1581092160562-40aa08e78837?q=80&w=2940&auto=format&fit=crop'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-warning-500 text-white px-2 py-1 rounded text-sm font-semibold">Tutorial</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 12, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">12 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            AutoCAD Basics: Creating Your First Architectural Drawing
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Step-by-step tutorial for beginners to create professional architectural drawings using AutoCAD software.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1671361506257-499493886dc4" 
+                                     alt="Usman Malik, AutoCAD Specialist at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Usman Malik</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('autocad-tutorial', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Blog Post 6 -->
+                <article class="card overflow-hidden group cursor-pointer hover:scale-105 transition-all duration-300 blog-post" data-category="marketing" onclick="openArticle('seo-checklist')">
+                    <div class="relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1625296278775-c0ccc86b9338" 
+                             alt="SEO optimization checklist with search engine rankings and keyword research tools displayed on screen" 
+                             class="w-full h-48 object-cover group-hover:scale-110 transition-transform duration-500"
+                             onerror="this.src='https://images.pexels.com/photos/270637/pexels-photo-270637.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                        <div class="absolute top-4 left-4">
+                            <span class="bg-accent-500 text-white px-2 py-1 rounded text-sm font-semibold">Digital Marketing</span>
+                        </div>
+                        <div class="absolute top-4 right-4">
+                            <span class="bg-white/90 text-primary-600 px-2 py-1 rounded text-xs font-semibold">Free Download</span>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center space-x-2 mb-3">
+                            <span class="text-text-secondary text-sm">October 10, 2025</span>
+                            <span class="text-text-secondary">•</span>
+                            <span class="text-text-secondary text-sm">7 min read</span>
+                        </div>
+                        <h3 class="text-xl font-inter font-semibold mb-3 group-hover:text-primary-600 transition-colors">
+                            Ultimate SEO Checklist for 2025 (Free Download)
+                        </h3>
+                        <p class="text-text-secondary text-sm mb-4">
+                            Complete SEO checklist with actionable steps to improve your website's search engine rankings and organic traffic.
+                        </p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2">
+                                <img src="https://images.unsplash.com/photo-1673383936687-ea15a01721fa" 
+                                     alt="Fatima Khan, SEO Specialist at Digital Setter Pro" 
+                                     class="w-8 h-8 rounded-full object-cover"
+                                     onerror="this.src='https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;">
+                                <span class="text-text-secondary text-sm">Fatima Khan</span>
+                            </div>
+                            <button class="text-primary-600 hover:text-primary-700 transition-colors" onclick="shareArticle('seo-checklist', event)">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.367 2.684 3 3 0 00-5.367-2.684z"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Load More Button -->
+            <div class="text-center mt-12">
+                <button class="btn-secondary text-lg px-8 py-4 hover:scale-105 transition-all duration-300" onclick="loadMorePosts()">
+                    Load More Articles
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Tools Section -->
+    <section class="py-20 bg-surface">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold mb-4">Interactive Tools & Resources</h2>
+                <p class="text-xl text-text-secondary max-w-2xl mx-auto">
+                    Free tools and calculators to help you plan your digital projects
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Website Cost Calculator -->
+                <div class="card p-8 text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-primary-500 to-primary-600 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold mb-3">Website Cost Calculator</h3>
+                    <p class="text-text-secondary mb-6">Get an instant estimate for your website project based on your requirements.</p>
+                    <button class="btn-primary w-full" onclick="openCalculator('website')">
+                        Calculate Cost
+                    </button>
+                </div>
+
+                <!-- Design Quiz -->
+                <div class="card p-8 text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-secondary-500 to-secondary-600 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M9.5,3A6.5,6.5 0 0,1 16,9.5C16,11.11 15.41,12.59 14.44,13.73L14.71,14H16.5C17.88,14 19,15.12 19,16.5V18A2,2 0 0,1 17,20H7A2,2 0 0,1 5,18V16.5C5,15.12 6.12,14 7.5,14H9.29L9.56,13.73C8.59,12.59 8,11.11 8,9.5A6.5,6.5 0 0,1 9.5,3M9.5,5A4.5,4.5 0 0,0 5,9.5A4.5,4.5 0 0,0 9.5,14A4.5,4.5 0 0,0 14,9.5A4.5,4.5 0 0,0 9.5,5Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold mb-3">Brand Style Quiz</h3>
+                    <p class="text-text-secondary mb-6">Discover your perfect brand style with our interactive design personality quiz.</p>
+                    <button class="btn-secondary w-full" onclick="openQuiz('brand-style')">
+                        Take Quiz
+                    </button>
+                </div>
+
+                <!-- Project Planner -->
+                <div class="card p-8 text-center group hover:scale-105 transition-all duration-300">
+                    <div class="w-16 h-16 bg-gradient-to-br from-accent-500 to-accent-600 rounded-xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M19,3H5C3.89,3 3,3.89 3,5V19A2,2 0 0,0 5,21H19A2,2 0 0,0 21,19V5C21,3.89 20.1,3 19,3M16.5,16.25L13.5,14.75L10.5,16.25L11.5,12.75L8.5,10.25L12,10.25L13.5,6.75L15,10.25L18.5,10.25L15.5,12.75L16.5,16.25Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-inter font-semibold mb-3">Project Timeline Planner</h3>
+                    <p class="text-text-secondary mb-6">Plan your digital project timeline with our interactive planning tool.</p>
+                    <button class="btn-accent w-full" onclick="openPlanner('project')">
+                        Start Planning
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter & Social Proof -->
+    <section class="py-20 bg-gradient-to-br from-primary-900 to-secondary-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-3xl md:text-4xl font-inter font-bold mb-4">Stay Updated with Digital Insights</h2>
+                <p class="text-xl text-gray-200 mb-8">
+                    Join 500+ professionals receiving weekly tips, trends, and exclusive resources
+                </p>
+                
+                <!-- Newsletter Form -->
+                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-8 mb-12">
+                    <div class="flex flex-col md:flex-row gap-4 max-w-2xl mx-auto">
+                        <input type="email" placeholder="Enter your email address" 
+                               class="input-field flex-1 bg-white/20 border-white/30 text-white placeholder-gray-300" id="footer-newsletter-email">
+                        <button class="btn-primary bg-white text-primary-600 hover:bg-gray-100" onclick="subscribeFooterNewsletter()">
+                            Subscribe Free
+                        </button>
+                    </div>
+                    <p class="text-sm text-gray-300 mt-4">
+                        ✓ Weekly industry insights ✓ Free templates & guides ✓ Local business tips ✓ Unsubscribe anytime
+                    </p>
+                </div>
+
+                <!-- Social Proof -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-primary-400 mb-2">500+</div>
+                        <p class="text-gray-300">Newsletter Subscribers</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-secondary-400 mb-2">50+</div>
+                        <p class="text-gray-300">Published Articles</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-primary-400 mb-2">10K+</div>
+                        <p class="text-gray-300">Monthly Readers</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl md:text-4xl font-bold text-secondary-400 mb-2">95%</div>
+                        <p class="text-gray-300">Reader Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-text-primary text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Company Info -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-gradient-to-br from-primary-500 to-secondary-500 rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-inter font-bold text-xl">Digital Setter Pro</h3>
+                            <p class="text-sm text-gray-400">Your Digital Foundation Experts</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 mb-6 max-w-md">
+                        Complete IT Solutions Under One Roof. We specialize in Graphic Design, Video Editing, Web Development, Digital Marketing, and AutoCAD services with local expertise and global standards.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-primary-500 rounded-lg flex items-center justify-center hover:bg-primary-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-secondary-500 rounded-lg flex items-center justify-center hover:bg-secondary-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="w-10 h-10 bg-accent-500 rounded-lg flex items-center justify-center hover:bg-accent-600 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="font-inter font-semibold text-lg mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="homepage.html" class="text-gray-300 hover:text-primary-400 transition-colors">Home</a></li>
+                        <li><a href="services.html" class="text-gray-300 hover:text-primary-400 transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="text-gray-300 hover:text-primary-400 transition-colors">Portfolio</a></li>
+                        <li><a href="about.html" class="text-gray-300 hover:text-primary-400 transition-colors">About Us</a></li>
+                        <li><a href="blog.html" class="text-gray-300 hover:text-primary-400 transition-colors">Blog</a></li>
+                        <li><a href="contact.html" class="text-gray-300 hover:text-primary-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="font-inter font-semibold text-lg mb-6">Contact Info</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3">
+                            <svg class="w-5 h-5 text-primary-400 mt-1 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                            <p class="text-gray-300 text-sm">Gujranwala, Punjab, Pakistan</p>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                            </svg>
+                            <p class="text-gray-300 text-sm">+92 321 456 7890</p>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <svg class="w-5 h-5 text-primary-400 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                            <p class="text-gray-300 text-sm">info@digitalsetterpro.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-700 mt-12 pt-8 text-center">
+                <p class="text-gray-400 text-sm">
+                    © 2025 Digital Setter Pro. All Rights Reserved. | Designed & Developed with ❤️ in Gujranwala
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Article Modal -->
+    <div id="article-modal" class="fixed inset-0 bg-black/50 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+            <div class="sticky top-0 bg-white border-b border-border-light p-6 flex items-center justify-between">
+                <h3 class="text-xl font-inter font-semibold" id="modal-title">Article Title</h3>
+                <button onclick="closeArticleModal()" class="p-2 hover:bg-gray-100 rounded-lg transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="p-6" id="modal-content">
+                <!-- Article content will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-btn').addEventListener('click', function() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Category Filter Functionality
+        const categoryFilters = document.querySelectorAll('.category-filter');
+        const blogPosts = document.querySelectorAll('.blog-post');
+
+        categoryFilters.forEach(filter => {
+            filter.addEventListener('click', function() {
+                const category = this.getAttribute('data-category');
+                
+                // Update active filter
+                categoryFilters.forEach(f => {
+                    f.classList.remove('active', 'bg-primary-500', 'text-white');
+                    f.classList.add('bg-gray-100', 'text-text-primary');
+                });
+                this.classList.add('active', 'bg-primary-500', 'text-white');
+                this.classList.remove('bg-gray-100', 'text-text-primary');
+                
+                // Filter posts
+                blogPosts.forEach(post => {
+                    if (category === 'all' || post.getAttribute('data-category') === category) {
+                        post.style.display = 'block';
+                        post.classList.add('animate-fade-in');
+                    } else {
+                        post.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Newsletter Subscription
+        function subscribeNewsletter() {
+            const email = document.getElementById('newsletter-email').value;
+            if (email && email.includes('@')) {
+                alert('Thank you for subscribing! You\'ll receive weekly digital insights.');
+                document.getElementById('newsletter-email').value = '';
+            } else {
+                alert('Please enter a valid email address.');
+            }
+        }
+
+        function subscribeFooterNewsletter() {
+            const email = document.getElementById('footer-newsletter-email').value;
+            if (email && email.includes('@')) {
+                alert('Thank you for subscribing! You\'ll receive weekly digital insights.');
+                document.getElementById('footer-newsletter-email').value = '';
+            } else {
+                alert('Please enter a valid email address.');
+            }
+        }
+
+        // Article Modal Functions
+        function openArticle(articleId) {
+            const modal = document.getElementById('article-modal');
+            const title = document.getElementById('modal-title');
+            const content = document.getElementById('modal-content');
+            
+            // Sample article content based on ID
+            const articles = {
+                'featured': {
+                    title: 'How Gujranwala Businesses Increased Sales by 300% with Digital Marketing',
+                    content: `
+                        <div class="prose max-w-none">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Digital marketing success story" class="w-full h-64 object-cover rounded-lg mb-6">
+                            <p class="text-lg text-text-secondary mb-6">In the heart of Punjab, Gujranwala businesses are experiencing unprecedented growth through strategic digital marketing initiatives...</p>
+                            <h3 class="text-xl font-semibold mb-4">The Challenge</h3>
+                            <p class="mb-4">Local businesses in Gujranwala faced significant challenges in reaching their target audience through traditional marketing methods...</p>
+                            <h3 class="text-xl font-semibold mb-4">The Solution</h3>
+                            <p class="mb-4">Our comprehensive digital marketing strategy included:</p>
+                            <ul class="list-disc pl-6 mb-6">
+                                <li>Search Engine Optimization (SEO)</li>
+                                <li>Social Media Marketing</li>
+                                <li>Pay-Per-Click Advertising</li>
+                                <li>Content Marketing</li>
+                                <li>Email Marketing Campaigns</li>
+                            </ul>
+                            <h3 class="text-xl font-semibold mb-4">The Results</h3>
+                            <p class="mb-4">Within 6 months, our clients achieved remarkable results that exceeded all expectations...</p>
+                        </div>
+                    `
+                },
+                'design-trends-2025': {
+                    title: 'Top 10 Graphic Design Trends for 2025',
+                    content: `
+                        <div class="prose max-w-none">
+                            <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3" alt="Design trends 2025" class="w-full h-64 object-cover rounded-lg mb-6">
+                            <p class="text-lg text-text-secondary mb-6">As we move into 2025, graphic design continues to evolve with new technologies and changing consumer preferences...</p>
+                            <h3 class="text-xl font-semibold mb-4">1. AI-Generated Graphics</h3>
+                            <p class="mb-4">Artificial intelligence is revolutionizing how designers create and iterate on visual concepts...</p>
+                            <h3 class="text-xl font-semibold mb-4">2. Sustainable Design Practices</h3>
+                            <p class="mb-4">Environmental consciousness is driving designers to adopt more sustainable practices...</p>
+                        </div>
+                    `
+                }
+            };
+            
+            const article = articles[articleId] || articles['featured'];
+            title.textContent = article.title;
+            content.innerHTML = article.content;
+            
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeArticleModal() {
+            const modal = document.getElementById('article-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Share Article Function
+        function shareArticle(articleId, event) {
+            event.stopPropagation();
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Digital Setter Pro Blog',
+                    text: 'Check out this article from Digital Setter Pro',
+                    url: window.location.href + '#' + articleId
+                });
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                const url = window.location.href + '#' + articleId;
+                navigator.clipboard.writeText(url).then(() => {
+                    alert('Article link copied to clipboard!');
+                });
+            }
+        }
+
+        // Interactive Tools Functions
+        function openCalculator(type) {
+            alert('Website Cost Calculator coming soon! Contact us for a personalized quote.');
+        }
+
+        function openQuiz(type) {
+            alert('Brand Style Quiz coming soon! Discover your perfect design style.');
+        }
+
+        function openPlanner(type) {
+            alert('Project Timeline Planner coming soon! Plan your digital transformation.');
+        }
+
+        function loadMorePosts() {
+            alert('Loading more articles... Stay tuned for more insights!');
+        }
+
+        // Close modal when clicking outside
+        document.getElementById('article-modal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeArticleModal();
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
